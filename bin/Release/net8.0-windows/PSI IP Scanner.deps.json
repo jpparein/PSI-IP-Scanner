@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PSI IP Scanner/1.0.0": {
+        "runtime": {
+          "PSI IP Scanner.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PSI IP Scanner/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
